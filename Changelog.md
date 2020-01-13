@@ -11,7 +11,7 @@
 
 ***
 
-## 1st January 2020
+## Template Date
 
 **🎉Template Release** `v1.0` `Released to Production`
 
