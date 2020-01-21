@@ -1,3 +1,9 @@
+## 21st January 2020
+**:wrench: Additional error and error adjustments** `v1.0` `Documentation`
+* RULE_BOTH_EXPENSES_SUPPLIED - New Error in Submit Self-Employment Adjustments
+* RULE_NO_ADJUSTMENTS_MADE - Error changed to 403 in Retrieve UK Property BSAS
+* RULE_TYPE_OF_BUSINESS_INCORRECT - Error changed to 403 in Submit UK Property Adjustments
+
 ## 13th January 2020
 **:book: Documentation available in Sandbox for endpoints:** `v1.0` `Documentation`
 * List Business Source Adjustable Summaries (BSAS)
