@@ -1,5 +1,5 @@
 ## 3rd February 2020
-**:wrench: Alignments with backend services** `v1.0` `Testable in Sandbox`
+**:wrench: Alignments with backend services:** `v1.0` `Testable in Sandbox`
 * List Business Source Adjustable Summaries (BSAS)
 * Trigger a Business Source Adjustable Summary (BSAS)
 * Retrieve a Self-Employment Business Source Adjustable Summary (BSAS)
