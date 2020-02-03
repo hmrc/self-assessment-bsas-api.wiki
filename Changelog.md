@@ -1,3 +1,25 @@
+## 3rd February 2020
+****:wrench: Alignments with backend services** `v1.0` `Testable in Sandbox`
+* List Business Source Adjustable Summaries (BSAS)
+* Trigger a Business Source Adjustable Summary (BSAS)
+* Retrieve a Self-Employment Business Source Adjustable Summary (BSAS)
+* Retrieve a Self-Employment Business' Summary Adjustments
+* Submit an Adjustment to a Self-Employment Business Summary
+* Retrieve a UK Property Business Source Adjustable Summary (BSAS)
+* Retrieve a UK Property Business' Summary Adjustments
+* Submit an Adjustment to a UK Property Business Summary
+
+## 30th January 2020
+**🎉 Endpoints available in Sandbox:** `v1.0` `Testable in Sandbox`
+* List Business Source Adjustable Summaries (BSAS)
+* Trigger a Business Source Adjustable Summary (BSAS)
+* Retrieve a Self-Employment Business Source Adjustable Summary (BSAS)
+* Retrieve a Self-Employment Business' Summary Adjustments
+* Submit an Adjustment to a Self-Employment Business Summary
+* Retrieve a UK Property Business Source Adjustable Summary (BSAS)
+* Retrieve a UK Property Business' Summary Adjustments
+* Submit an Adjustment to a UK Property Business Summary
+
 ## 21st January 2020
 **:wrench: Additional error and error adjustments** `v1.0` `Documentation`
 * RULE_BOTH_EXPENSES_SUPPLIED - New Error in Submit Self-Employment Adjustments
