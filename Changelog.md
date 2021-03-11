@@ -1,3 +1,10 @@
+## 11th March 2021
+🎉 **New API Version - `v2.0` endpoints available in Sandbox** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/2.0)<br>
+**:wrench: Alignments with backend services:** `v2.0` `Testable in Sandbox`
+* Retrieve a Foreign Property Business' Summary Adjustments
+* Retrieve a Foreign Property Business Source Adjustable Summary (BSAS)
+* Submit a Foreign Property Business' Accounting Adjustments
+
 ## 3rd February 2020
 **:wrench: Alignments with backend services:** `v1.0` `Testable in Sandbox`
 * List Business Source Adjustable Summaries (BSAS)
