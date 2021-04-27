@@ -1,3 +1,6 @@
+## 19th April 2021
+🎉 **v2.0 endpoints released into Production** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/2.0)
+
 ## 11th March 2021
 🎉 **New API Version - `v2.0` endpoints available in Sandbox** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/2.0)<br>
 **:wrench: Alignments with backend services:** `v2.0` `Testable in Sandbox`
