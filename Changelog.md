@@ -1,6 +1,6 @@
 ## 21st June 2021
 **:wrench: Adjusted Documentation for Endpoints**
-  * Cleaned formatting for Regex in **businessId** field descriptions
+  * Adjusted formatting for Regex in **businessId** field descriptions
 
 ## 19th April 2021
 🎉 **v2.0 endpoints released into Production** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/2.0)
